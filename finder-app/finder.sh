@@ -1,5 +1,6 @@
 #!/bin/bash
 
+
 numOfparams=$#
 dir=$1
 string=$2
